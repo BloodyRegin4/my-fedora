@@ -1,3 +1,4 @@
-# Fonts (personal-use license, do not redistribute)
-grub/theme/fonts/*.ttf
-grub/theme/fonts/*.pf2
+# Third-party assets (not redistributed, see README)
+grub/theme/background.*
+grub/theme/fonts/*
+!grub/theme/fonts/.gitkeep

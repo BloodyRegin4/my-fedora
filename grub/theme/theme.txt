@@ -1,0 +1,20 @@
+desktop-image: "background.jpg"
+desktop-color: "#0b1f3f"
+title-text: ""
+
++ boot_menu {
+    left = 8%
+    top = 31%
+    width = 84%
+    height = 38%
+    item_font = "Grime Slime Regular 30"
+    item_color = "#666666"
+    selected_item_color = "#858585"
+    item_height = 40
+    item_spacing = 34
+    item_padding = 16
+    menu_pixmap_style = "menu_*.png"
+    icon_width = 0
+    icon_height = 0
+    item_icon_space = 0
+}
